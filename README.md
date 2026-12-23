@@ -66,3 +66,7 @@ Variables definidas en `env.example`:
 | `npm run build` | Genera la compilación de producción con Vite |
 | `npm run preview` | Previsualiza la compilación de producción |
 | `npm run lint` | Ejecuta ESLint |
+
+## Licencia
+
+Este proyecto está bajo la Licencia MIT. Ver el archivo [`LICENSE`](./LICENSE) para más detalles.
